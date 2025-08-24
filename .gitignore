@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv
+venv/
+env/
+.ipynb_checkpoints/
+
+# Por defecto ignorar artefactos generados...
+data/*
+models/*
+outputs/*
+docs/loes_index.json
+
+# ...pero permitir estos archivos clave para la evaluación:
+!data/
+!models/
+!outputs/
+!docs/
+
+!data/resoluciones_sinteticas.csv
+!models/classifier.joblib
+!outputs/reporte_isty_resoluciones.pdf
+!docs/loes_index.json
+
+# SO/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
